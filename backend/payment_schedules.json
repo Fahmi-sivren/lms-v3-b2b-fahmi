@@ -1,0 +1,656 @@
+{
+  "LOAN-2024-001": [
+    {
+      "installmentNo": 1,
+      "dueDate": "2024-10-24",
+      "principal": 423.17,
+      "interest": 6000,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 2,
+      "dueDate": "2024-11-24",
+      "principal": 473.95,
+      "interest": 5949.22,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 3,
+      "dueDate": "2024-12-24",
+      "principal": 530.83,
+      "interest": 5892.35,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 4,
+      "dueDate": "2025-01-24",
+      "principal": 594.53,
+      "interest": 5828.65,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 5,
+      "dueDate": "2025-02-24",
+      "principal": 665.87,
+      "interest": 5757.3,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 6,
+      "dueDate": "2025-03-24",
+      "principal": 745.77,
+      "interest": 5677.4,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 7,
+      "dueDate": "2025-04-24",
+      "principal": 835.27,
+      "interest": 5587.91,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 8,
+      "dueDate": "2025-05-24",
+      "principal": 935.5,
+      "interest": 5487.67,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 9,
+      "dueDate": "2025-06-24",
+      "principal": 1047.76,
+      "interest": 5375.41,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 10,
+      "dueDate": "2025-07-24",
+      "principal": 1173.49,
+      "interest": 5249.68,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 11,
+      "dueDate": "2025-08-24",
+      "principal": 1314.31,
+      "interest": 5108.86,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 12,
+      "dueDate": "2025-09-24",
+      "principal": 1472.03,
+      "interest": 4951.15,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 13,
+      "dueDate": "2025-10-24",
+      "principal": 1648.67,
+      "interest": 4774.5,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 14,
+      "dueDate": "2025-11-24",
+      "principal": 1846.51,
+      "interest": 4576.66,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 15,
+      "dueDate": "2025-12-24",
+      "principal": 2068.09,
+      "interest": 4355.08,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 16,
+      "dueDate": "2026-01-24",
+      "principal": 2316.26,
+      "interest": 4106.91,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 17,
+      "dueDate": "2026-02-24",
+      "principal": 2594.21,
+      "interest": 3828.96,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 18,
+      "dueDate": "2026-03-24",
+      "principal": 2905.52,
+      "interest": 3517.66,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 19,
+      "dueDate": "2026-04-24",
+      "principal": 3254.18,
+      "interest": 3168.99,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 20,
+      "dueDate": "2026-05-24",
+      "principal": 3644.68,
+      "interest": 2778.49,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 21,
+      "dueDate": "2026-06-24",
+      "principal": 4082.04,
+      "interest": 2341.13,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 22,
+      "dueDate": "2026-07-24",
+      "principal": 4571.89,
+      "interest": 1851.29,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 23,
+      "dueDate": "2026-08-24",
+      "principal": 5120.51,
+      "interest": 1302.66,
+      "fees": 0,
+      "total": 6423.17,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 24,
+      "dueDate": "2026-09-24",
+      "principal": 5734.96,
+      "interest": 688.2,
+      "fees": 0,
+      "total": 6423.16,
+      "status": "pending"
+    }
+  ],
+  "LOAN-2024-002": [
+    {
+      "installmentNo": 1,
+      "dueDate": "2024-10-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 2,
+      "dueDate": "2024-11-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 3,
+      "dueDate": "2024-12-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 4,
+      "dueDate": "2025-01-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 5,
+      "dueDate": "2025-02-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 6,
+      "dueDate": "2025-03-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 7,
+      "dueDate": "2025-04-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 8,
+      "dueDate": "2025-05-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 9,
+      "dueDate": "2025-06-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 10,
+      "dueDate": "2025-07-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 11,
+      "dueDate": "2025-08-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 12,
+      "dueDate": "2025-09-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 13,
+      "dueDate": "2025-10-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 14,
+      "dueDate": "2025-11-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 15,
+      "dueDate": "2025-12-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 16,
+      "dueDate": "2026-01-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 17,
+      "dueDate": "2026-02-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 18,
+      "dueDate": "2026-03-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 19,
+      "dueDate": "2026-04-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 20,
+      "dueDate": "2026-05-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 21,
+      "dueDate": "2026-06-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 22,
+      "dueDate": "2026-07-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 23,
+      "dueDate": "2026-08-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 24,
+      "dueDate": "2026-09-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 25,
+      "dueDate": "2026-10-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 26,
+      "dueDate": "2026-11-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 27,
+      "dueDate": "2026-12-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 28,
+      "dueDate": "2027-01-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 29,
+      "dueDate": "2027-02-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 30,
+      "dueDate": "2027-03-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 31,
+      "dueDate": "2027-04-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 32,
+      "dueDate": "2027-05-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 33,
+      "dueDate": "2027-06-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 34,
+      "dueDate": "2027-07-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 35,
+      "dueDate": "2027-08-20",
+      "principal": 2777.78,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.78,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 36,
+      "dueDate": "2027-09-20",
+      "principal": 2777.7,
+      "interest": 10500,
+      "fees": 0,
+      "total": 13277.7,
+      "status": "pending"
+    }
+  ],
+  "LOAN-2024-003": [
+    {
+      "installmentNo": 1,
+      "dueDate": "2024-10-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 2,
+      "dueDate": "2024-11-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 3,
+      "dueDate": "2024-12-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 4,
+      "dueDate": "2025-01-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 5,
+      "dueDate": "2025-02-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 6,
+      "dueDate": "2025-03-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 7,
+      "dueDate": "2025-04-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 8,
+      "dueDate": "2025-05-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 9,
+      "dueDate": "2025-06-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 10,
+      "dueDate": "2025-07-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 11,
+      "dueDate": "2025-08-21",
+      "principal": 0,
+      "interest": 2125,
+      "fees": 0,
+      "total": 2125,
+      "status": "pending"
+    },
+    {
+      "installmentNo": 12,
+      "dueDate": "2025-09-21",
+      "principal": 25000,
+      "interest": 2125,
+      "fees": 0,
+      "total": 27125,
+      "status": "pending"
+    }
+  ]
+}
